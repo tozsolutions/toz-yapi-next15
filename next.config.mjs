@@ -7,9 +7,8 @@ const nextConfig = {
         hostname: '**',
       },
     ],
+    unoptimized: true,
   },
-  output: 'export',
-  trailingSlash: true,
   eslint: {
     ignoreDuringBuilds: true,
   },
