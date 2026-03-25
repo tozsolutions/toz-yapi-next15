@@ -8,6 +8,8 @@ const nextConfig = {
       },
     ],
   },
+  output: 'export',
+  trailingSlash: true,
   eslint: {
     ignoreDuringBuilds: true,
   },
